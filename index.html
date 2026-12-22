@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Micro-interactions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <header>
+            <p class="eyebrow">DAY 2 - TASK 2</p>
+            <h1>Micro-interaction Playground</h1>
+            <p class="subtitle">
+                Small animations make websites interactive.
+            </p>
+        </header>
+
+        <!-- Loading Effect -->
+        <section class="panel">
+            <h2>Loading Transition</h2>
+            <p>Click the button to see loading animation.</p>
+
+            <button id="loadButton" class="primary">
+                Start Loading
+            </button>
+
+            <div id="loader" class="loader-area">
+                <span class="spinner"></span>
+                <span>Loading your content...</span>
+            </div>
+        </section>
+
+        <!-- Toast Notification -->
+        <section class="panel">
+            <h2>Toast Notification</h2>
+            <p>Show success or error messages.</p>
+
+            <div class="button-row">
+                <button id="successButton" class="primary">
+                    Success Toast
+                </button>
+
+                <button id="errorButton" class="secondary">
+                    Error Toast
+                </button>
+            </div>
+        </section>
+
+        <!-- Input Validation -->
+        <section class="panel">
+            <h2>Input Validation</h2>
+            <p>Enter a message and submit it.</p>
+
+            <form id="noteForm">
+                <label for="noteInput">Your Message</label>
+
+                <input
+                    type="text"
+                    id="noteInput"
+                    placeholder="Write at least 3 characters"
+                >
+
+                <button type="submit" class="primary">
+                    Submit Message
+                </button>
+
+                <p id="validationMessage" class="validation"></p>
+            </form>
+        </section>
+
+        <div id="toast" class="toast"></div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
